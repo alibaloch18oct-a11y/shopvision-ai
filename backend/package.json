@@ -1,0 +1,23 @@
+{
+  "name": "shopvision-ai-backend",
+  "version": "1.0.0",
+  "description": "ShopVision AI backend",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "groq-sdk": "^0.30.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
